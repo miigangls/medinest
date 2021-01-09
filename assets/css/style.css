@@ -1,0 +1,85 @@
+/*=============================================
+Estilos generales MediNest
+=============================================*/
+
+:root{
+	--medinest-primary: #0d9488;
+	--medinest-dark: #134e4a;
+}
+
+body{
+	background: #f5f6fa;
+}
+
+.navbar{
+	background: var(--medinest-dark);
+}
+
+.navbar-brand{
+	font-weight: 700;
+}
+
+.btn-primary{
+	background: var(--medinest-primary);
+	border-color: var(--medinest-primary);
+}
+
+.btn-primary:hover, .btn-primary:focus{
+	background: #0f766e;
+	border-color: #0f766e;
+}
+
+.btn-outline-primary{
+	color: var(--medinest-primary);
+	border-color: var(--medinest-primary);
+}
+
+.btn-outline-primary:hover, .btn-outline-primary.active{
+	background: var(--medinest-primary);
+	border-color: var(--medinest-primary);
+}
+
+.text-primary{
+	color: var(--medinest-primary) !important;
+}
+
+.bg-primary{
+	background-color: var(--medinest-primary) !important;
+}
+
+.text-bg-primary{
+	background-color: var(--medinest-primary) !important;
+}
+
+.hero{
+	background: linear-gradient(135deg, var(--medinest-dark) 0%, var(--medinest-primary) 100%);
+}
+
+.specialty-card, .doctor-card{
+	transition: transform .15s ease-in-out;
+	border: none;
+}
+
+.specialty-card:hover, .doctor-card:hover{
+	transform: translateY(-4px);
+}
+
+.doctor-photo{
+	font-size: 5rem;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 160px;
+	border-radius: var(--bs-card-border-radius) var(--bs-card-border-radius) 0 0;
+	background: #ccfbf1;
+	color: var(--medinest-primary);
+}
+
+.badge{
+	text-transform: capitalize;
+}
+
+footer{
+	background: var(--medinest-dark);
+	color: #99f6e4;
+}
